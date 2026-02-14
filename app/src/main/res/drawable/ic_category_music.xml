@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Headphones -->
+
+
+    <!-- Headband -->
+    <path
+        android:strokeColor="#EC4899"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M10,10Q16,6 22,10" />
+
+    <!-- Music Note 1 (Treble Clef Style) -->
+    <path
+        android:fillColor="#DB2777"
+        android:pathData="M14,18l2,-6 2,2 -2,4 -2,0z" />
+
+
+
+    <!-- Music Note 2 (Eighth Note) -->
+    <path
+        android:fillColor="#BE185D"
+        android:pathData="M22,10l-2,6 2,0 2,-4 -2,0z" />
+
+
+    <!-- Equalizer Bars -->
+    <path
+        android:strokeColor="#F472B6"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M26,10v12M28,14v8M30,12v10" />
+
+    <!-- Sound Waves -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.6"
+        android:strokeLineCap="round"
+        android:pathData="M8,22q2,-2 4,0M8,24q3,-2 6,0M8,26q2,-2 4,0" />
+
+    <!-- Vinyl Record (Optional Detail) -->
+
+</vector>

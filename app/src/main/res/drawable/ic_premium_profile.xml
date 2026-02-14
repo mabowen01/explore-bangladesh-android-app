@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M60,0C26.86,0 0,26.86 0,60s26.86,60 60,60 60,-26.86 60,-60S93.14,0 60,0z" />
+
+    <!-- Gradient Overlay -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M60,0C26.86,0 0,26.86 0,60v60h120V60C120,26.86 93.14,0 60,0z" />
+
+    <!-- Head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,25c9.66,0 17.5,7.84 17.5,17.5S69.66,60 60,60s-17.5,-7.84 -17.5,-17.5S50.34,25 60,25z" />
+
+    <!-- Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,65H40c-5.52,0 -10,4.48 -10,10v25h60V75C90,69.48 85.52,65 80,65z" />
+
+    <!-- Premium Crown -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M60,15l8.66,17.32L90,35l-15,15 3.46,20.36L60,60 41.54,70.36 45,50 30,35l21.34,-2.68z" />
+
+    <!-- Sparkle 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,20l2,4 4,2 -4,2 -2,4 -2,-4 -4,-2 4,-2z" />
+
+    <!-- Sparkle 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,35l1.5,3 3,1.5 -3,1.5 -1.5,3 -1.5,-3 -3,-1.5 3,-1.5z" />
+</vector>

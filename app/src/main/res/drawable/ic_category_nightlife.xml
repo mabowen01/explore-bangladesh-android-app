@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Moon -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M6,6c2,0 3,1 4,1s2,-1 4,-1v2c-1,0 -2,1 -4,1s-3,-1 -4,-1z" />
+
+    <!-- Stars -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M12,4l0.3,0.6 0.6,0.3 -0.6,0.3 -0.3,0.6 -0.3,-0.6 -0.6,-0.3 0.6,-0.3z" />
+
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M20,8l0.25,0.5 0.5,0.25 -0.5,0.25 -0.25,0.5 -0.25,-0.5 -0.5,-0.25 0.5,-0.25z" />
+
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M26,6l0.2,0.4 0.4,0.2 -0.4,0.2 -0.2,0.4 -0.2,-0.4 -0.4,-0.2 0.4,-0.2z" />
+
+    <!-- Martini Glass -->
+    <!-- Glass Bowl -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M16,12l-6,8h12z" />
+
+    <!-- Glass Stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,20l0,4" />
+
+    <!-- Glass Base -->
+
+
+    <!-- Olive/Skewer -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M20,14l-1,2 1,1 1,-2z" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M16,14l4,0" />
+
+    <!-- Wine Glass -->
+    <!-- Bowl -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M24,14c-2,0 -2,3 -4,3s-2,-3 -4,-3v2c2,0 2,1 4,1s2,-1 4,-1z" />
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,16l0,4" />
+
+
+
+    <!-- Disco Ball Reflections -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="0.6"
+        android:pathData="M10,17l0,6M7,20h6M8.5,18.5l3,3M8.5,21.5l3,-3" />
+
+    <!-- Music Notes -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M28,10l-2,4 2,0 2,-2 -2,0z" />
+
+
+
+    <!-- Second Note -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M6,24l2,-2 1,1 -2,2z" />
+
+
+
+    <!-- Cocktail Umbrella -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M20,10l-2,2 4,0z" />
+
+    <path
+        android:strokeColor="#F97316"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M20,10l-2,4" />
+
+    <!-- Glow/Ambiance -->
+
+</vector>

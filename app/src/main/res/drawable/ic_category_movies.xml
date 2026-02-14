@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Film Strip Base -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M6,8h20v16H6z" />
+
+    <!-- Film Perforations (Left) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,10h1v1H8zM8,14h1v1H8zM8,18h1v1H8zM8,22h1v1H8z" />
+
+    <!-- Film Perforations (Right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M23,10h1v1h-1zM23,14h1v1h-1zM23,18h1v1h-1zM23,22h1v1h-1z" />
+
+    <!-- Movie Screen -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M10,11h12v10H10z" />
+
+    <!-- Screen Content (Mountains Scene) -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M12,16l3,-3 3,3 2,-2 2,2 -7,4 -3,-4z" />
+
+    <!-- Clapperboard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,6l4,2 -4,2z" />
+
+    <!-- Clapperboard Details -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M22,7h1v1h-1z" />
+
+    <!-- Director's Chair -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,24l2,-2 1,1 -2,2z" />
+
+    <!-- Spotlight Beams -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M26,8l-4,4 -2,-2 4,-4zM26,20l-4,-4 -2,2 4,4z" />
+
+    <!-- Star Rating -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M25,16l0.5,1 1,0.5 -1,0.5 -0.5,1 -0.5,-1 -1,-0.5 1,-0.5z" />
+</vector>

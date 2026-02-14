@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Basketball -->
+
+
+    <!-- Basketball Lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M11,5v12M5,11h12" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M7,7l8,8M7,15l8,-8" />
+
+    <!-- Tennis Ball -->
+
+
+    <!-- Tennis Ball Line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M16,21h10" />
+
+    <!-- Soccer/Football -->
+
+
+    <!-- Football Pattern -->
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="1.2"
+        android:pathData="M16,8v16M8,16h16" />
+
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="1.2"
+        android:pathData="M10,10l12,12M10,22l12,-12" />
+
+    <!-- Athletic Person Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,10l-2,4 1,2 2,-2z" />
+
+
+</vector>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="brand_green">#22C55E</color>
+    <color name="brand_green_dark">#16A34A</color>
+    <color name="brand_accent">#F97316</color>
+
+    <!-- Light mode background -->
+    <color name="bg_main">#FFFFFF</color>
+    <color name="bg_card">#F4F4F5</color>
+    <color name="status_bar">#FFFFFF</color>
+    <color name="profile_purple">#C671FF</color>
+    <color name="profile_purple_dark">#9B50FF</color>
+    <color name="profile_stat_bg">#F5E9FF</color>
+    <color name="profile_chip_bg">#F4F4FF</color>
+    <!-- Light mode text -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="primary_color">#2196F3</color>
+    <color name="input_border_normal">#E0E0E0</color>
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_icon_active">@color/brand_green</color>
+    <color name="bottom_nav_icon_inactive">#9CA3AF</color>
+
+    <!-- Basic -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+
+
+
+
+
+
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+
+
+
+</resources>

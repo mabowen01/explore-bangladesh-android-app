@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="12dp"
+    android:elevation="4dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Destination name -->
+        <TextView
+            android:id="@+id/tvDestName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Destination Name"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <!-- Favorite star (top-right) -->
+
+        <ImageView
+            android:id="@+id/imgFav"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:src="@drawable/ic_star_border"
+            android:contentDescription="Favorite"
+            android:padding="4dp" />
+
+        <!-- District -->
+        <TextView
+            android:id="@+id/tvDestDistrict"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDestName"
+            android:layout_marginTop="4dp"
+            android:text="District"
+            android:textSize="14sp" />
+
+        <!-- Category -->
+        <TextView
+            android:id="@+id/tvDestCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDestDistrict"
+            android:layout_marginTop="2dp"
+            android:text="Category"
+            android:textSize="14sp" />
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/tvDestDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDestCategory"
+            android:layout_marginTop="4dp"
+            android:text="Short description"
+            android:textSize="14sp" />
+
+        <!-- LIKE + COUNT row (bottom-right) -->
+        <LinearLayout
+            android:id="@+id/layoutLikes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvDestDescription"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imgLike"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_heart_outline"
+                android:contentDescription="Like"
+                android:padding="4dp" />
+
+            <TextView
+                android:id="@+id/tvLikes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="0 likes"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

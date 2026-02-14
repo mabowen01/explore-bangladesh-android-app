@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- white circle -->
+    <solid android:color="#FFFFFFFF" />
+
+    <!-- big radius to make it a circle -->
+    <corners android:radius="100dp" />
+
+    <!-- subtle green “glow” ring -->
+    <stroke
+        android:width="4dp"
+        android:color="#66059669" />
+
+    <!-- space inside circle so logo has breathing room -->
+    <padding
+        android:left="24dp"
+        android:top="24dp"
+        android:right="24dp"
+        android:bottom="24dp" />
+</shape>

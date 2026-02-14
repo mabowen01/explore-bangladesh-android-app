@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorPrimary">
+
+    <!-- Bookmark Ribbon -->
+    <path
+        android:fillColor="?attr/colorPrimary"
+        android:pathData="M6,4h12v16l-6,-4 -6,4z" />
+
+    <!-- Ribbon Fold/Crease -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M12,16l6,4V6l-6,0z" />
+
+    <!-- Ribbon Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"
+        android:pathData="M7,5h10v2H7z" />
+
+    <!-- Book Pages -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,6h8v12H8z" />
+
+    <!-- Page Lines -->
+    <path
+        android:strokeColor="?attr/colorPrimary"
+        android:strokeWidth="0.6"
+        android:strokeAlpha="0.3"
+        android:pathData="M10,8h4M10,10h4M10,12h4M10,14h4" />
+
+    <!-- Gold Corner -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M18,4l-6,6 -6,-6z" />
+
+    <!-- Corner Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M17,5l-5,5 -5,-5z" />
+
+    <!-- Ribbon Tail -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M12,20l-2,2 4,0z" />
+
+    <!-- Sparkle/Star for Favorite -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M14,8l0.5,1 1,0.5 -1,0.5 -0.5,1 -0.5,-1 -1,-0.5 1,-0.5z" />
+
+    <!-- Bookmark Shadow -->
+    <path
+        android:fillColor="#000000"
+        android:fillAlpha="0.1"
+        android:pathData="M17,5l1,1 -6,6 -6,-6 1,-1z" />
+</vector>

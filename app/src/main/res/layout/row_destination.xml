@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:clickable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tvDestName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Destination name"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <!-- District + Category -->
+        <TextView
+            android:id="@+id/tvDestMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="District · Category"
+            android:textSize="13sp"
+            android:textColor="#777777" />
+
+        <!-- NEW: Rating line -->
+        <TextView
+            android:id="@+id/tvDestRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="No ratings yet"
+            android:textSize="12sp"
+            android:textColor="#FF9800" />
+
+        <!-- Description (short) -->
+        <TextView
+            android:id="@+id/tvDestDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="Short description..."
+            android:textSize="13sp" />
+
+        <!-- Bottom row: favourite icon on the right -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="6dp">
+
+            <ImageView
+                android:id="@+id/imgFav"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_favorite_border"
+                android:contentDescription="favorite" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:layout_height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Museum/Greek Temple -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M8,16h16v8H8z" />
+
+    <!-- Temple Columns -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M10,12h2v12h-2zM14,12h2v12h-2zM18,12h2v12h-2zM22,12h2v12h-2z" />
+
+    <!-- Temple Roof/Pediment -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M8,12l8,-6 8,6 -16,0z" />
+
+    <!-- Classical Sculpture/Bust (as square) -->
+    <path
+        android:fillColor="#D1D5DB"
+        android:pathData="M14,18h4v4h-4z" />
+
+    <!-- Palette (Art) as square -->
+    <path
+
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="1"
+        android:pathData="M22,4h6v6h-6z" />
+
+    <!-- Paint Dots -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M24,6h2v2h-2z" />
+
+    <!-- Music Scroll/Sheet Music -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M4,8h8v6H4z" />
+
+    <!-- Music Staff Lines -->
+    <path
+        android:strokeColor="#A16207"
+        android:strokeWidth="1"
+        android:pathData="M5,10h6M5,12h6M5,14h6" />
+
+    <!-- Mask (Theater/Drama) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,20l4,0 -2,4 -4,0z" />
+
+    <!-- Mask Eyes -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M24,22h2v2h-2zM28,22h2v2h-2z" />
+</vector>

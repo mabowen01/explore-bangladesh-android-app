@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:layout_height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+
+    <!-- Tent -->
+    <path
+        android:fillColor="#854D0E"
+        android:pathData="M12,20l8,0 -4,-8z" />
+
+    <!-- Tent Door -->
+    <path
+        android:fillColor="#A16207"
+        android:pathData="M14,20h4v4h-4z" />
+
+    <!-- Tent Poles -->
+    <path
+        android:fillColor="#713F12"
+        android:pathData="M12,20v4M20,20v4" />
+
+    <!-- Campfire (as triangle) -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M22,18l2,4 -4,0z" />
+
+    <!-- Fire Flames -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M22,16l2,4 -4,0z" />
+
+    <!-- Firewood -->
+    <path
+        android:fillColor="#A16207"
+        android:pathData="M20,20h4v2h-4z" />
+
+    <!-- Trees -->
+    <path
+        android:fillColor="#166534"
+        android:pathData="M4,16l4,8 -8,0z" />
+
+    <!-- Tree Trunks -->
+    <path
+        android:fillColor="#854D0E"
+        android:pathData="M6,24h2v4H6z" />
+
+    <!-- Moon (as crescent shape) -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M4,4l4,0 0,4 -4,0z" />
+
+    <!-- Stars (as small plus signs) -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M8,4h2v2H8z" />
+
+    <!-- Sleeping Bag -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M8,24l8,0 -2,4 -4,0z" />
+</vector>

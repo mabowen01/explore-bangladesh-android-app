@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "66722506088",
+    "project_id": "bangladeshexplore-9f35a",
+    "storage_bucket": "bangladeshexplore-9f35a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66722506088:android:cf2beea99e02a186a3a2dd",
+        "android_client_info": {
+          "package_name": "com.example.bangladeshexplore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALyQfOCrGgvzeRqUL7va43TuCuujmCCCA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

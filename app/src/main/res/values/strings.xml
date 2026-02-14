@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BangladeshExplore</string>
+    <string-array name="destination_categories">
+        <item>Food</item>
+        <item>Travel</item>
+        <item>Sports</item>
+        <item>Movies</item>
+        <item>Adventure</item>
+        <item>Wellness</item>
+
+    </string-array>
+</resources>

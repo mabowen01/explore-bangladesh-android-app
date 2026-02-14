@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Base Gold Star -->
+    <path
+        android:fillColor="#FBBF24"
+        android:strokeColor="#D97706"
+        android:strokeWidth="0.3"
+        android:pathData="M12,1.618l3.09,6.262L22,9.268l-5,4.87 1.18,6.88L12,18.268l-6.18,3.75L7,14.138 2,9.268l6.91,-0.51z" />
+
+    <!-- Inner Shine -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M12,4.618l1.91,3.87 4.27,0.32 -3.25,3.16 0.77,4.45L12,15.368l-3.7,2.25 0.77,-4.45 -3.25,-3.16 4.27,-0.32z" />
+
+    <!-- Center Glow -->
+
+
+    <!-- Top Sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,1l0.5,1 1,0.5 -1,0.5 -0.5,1 -0.5,-1 -1,-0.5 1,-0.5z" />
+
+    <!-- Bottom Right Sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,18l0.3,0.6 0.6,0.3 -0.6,0.3 -0.3,0.6 -0.3,-0.6 -0.6,-0.3 0.6,-0.3z" />
+
+    <!-- Bottom Left Sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,18l0.3,0.6 0.6,0.3 -0.6,0.3 -0.3,0.6 -0.3,-0.6 -0.6,-0.3 0.6,-0.3z" />
+
+    <!-- Subtle Rays -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.5"
+        android:strokeAlpha="0.2"
+        android:pathData="M12,3l0,2M12,19l0,2M3,12l2,0M19,12l2,0M5.5,5.5l1.5,1.5M17,17l1.5,1.5M17,7l1.5,-1.5M5.5,18.5l1.5,-1.5" />
+</vector>
